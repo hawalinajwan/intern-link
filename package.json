@@ -1,6 +1,6 @@
 {
-  "name": "nextjs",
-  "version": "0.1.0",
+  "name": "intern-link",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -24,5 +24,6 @@
     "eslint-config-next": "16.2.0",
     "tailwindcss": "^4",
     "typescript": "^5"
-  }
+  },
+  "description": "Platform rekrutmen magang: lowongan, lamaran, review HRD, dan chat wawancara real-time."
 }
